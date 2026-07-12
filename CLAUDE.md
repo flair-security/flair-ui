@@ -9,7 +9,7 @@
 
 **Stack**: Angular 20+ (standalone, zoneless), TypeScript 5.8+, D3.js v7, Tailwind CSS 4, Node.js 22 LTS  
 **Role**: Web UI — network topology visualisation, alert dashboard, rule management, audit trail  
-**Licence**: BSL-1.1
+**Licence**: Apache 2.0
 
 ---
 
