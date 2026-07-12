@@ -22,7 +22,6 @@ github:
         - actions/setup-node
         - actions/setup-python
         - ossf/scorecard-action
-        - gitleaks/gitleaks-action
         - getplumber/plumber
 
     # --- No mutable image tags ---
